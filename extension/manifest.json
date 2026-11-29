@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "SpideyPet Reader",
+  "version": "2.0",
+  "description": "A spider crawls over the page you are on and colors important text its legs touch.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "contextMenus"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Read this web page (click again to stop)"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+S"
+      }
+    }
+  },
+  "host_permissions": [
+    "http://127.0.0.1/*"
+  ]
+}
+
