@@ -1,0 +1,8 @@
+# User-specific settings
+spidey-settings.json
+
+# Windows build artifacts are distributed through GitHub Releases
+*.exe
+*.dll
+*.pdb
+
